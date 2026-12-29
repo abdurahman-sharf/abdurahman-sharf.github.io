@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdurahman-sharf.github.io/sitemap.xml
